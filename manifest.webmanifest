@@ -1,0 +1,10 @@
+{
+  "name": "Jadwal Kegiatan Magang · Rutan Raba Bima",
+  "short_name": "Jadwal Magang",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#12305c",
+  "icons": [{ "src": "ikon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
